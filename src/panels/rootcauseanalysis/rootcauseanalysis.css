@@ -1,0 +1,101 @@
+/* Root Cause Analysis CSS */
+
+/* Define custom variables for alert colors */
+:root {
+  --high-alert-bg: #fee2e2;
+  --high-alert-text: #b91c1c;
+  --med-alert-bg: #fef3c7;
+  --med-alert-text: #92400e;
+  --low-alert-bg: #dbeafe;
+  --low-alert-text: #1e40af;
+}
+
+/* Table styles */
+.rca-table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Status badge styles */
+.status-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.status-open {
+  background-color: var(--med-alert-bg);
+  color: var(--med-alert-text);
+}
+
+.status-in-progress {
+  background-color: var(--low-alert-bg);
+  color: var(--low-alert-text);
+}
+
+.status-completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+/* Priority badge styles */
+.priority-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.priority-p0 {
+  background-color: var(--high-alert-bg);
+  color: var(--high-alert-text);
+}
+
+.priority-p1 {
+  background-color: #fdba74;
+  color: #9a3412;
+}
+
+.priority-p2 {
+  background-color: var(--med-alert-bg);
+  color: var(--med-alert-text);
+}
+
+.priority-p3 {
+  background-color: var(--low-alert-bg);
+  color: var(--low-alert-text);
+}
+
+/* Expanded row styles */
+.expanded-row {
+  background-color: #f9fafb;
+  border-top: none;
+}
+
+/* Pagination styles */
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0 1rem 1rem 0;
+}
+
+.pagination-button {
+  cursor: pointer;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.25rem;
+}
+
+.pagination-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-text {
+  font-size: 0.875rem;
+}
